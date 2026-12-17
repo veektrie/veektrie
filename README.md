@@ -1,126 +1,74 @@
+# Victory Adugbo
 
+**GTM Engineer at Strata. I run outbound campaigns that turn buying signals into qualified pipeline for B2B SaaS, fintech and cross-border payments teams.**
 
-# Hi, I'm Adugbo Victory
+Most GTM work is outbound, and outbound is a commercial system before it is a creative one. Someone has to decide which accounts are worth money, prove the data before it reaches a sending tool, keep domains and inboxes healthy enough to land, write first lines that survive a fact check, wire replies into the CRM, and kill the variants that do not pay. That is the work I do, end to end, and I measure it the way a commercial team should: positive reply rate, qualified meetings booked, cost per qualified account, and pipeline created.
 
-**Blockchain Developer | DApp Architect | Growth Strategist | Technical Writer**
+Based in Lagos, Nigeria, working with teams selling into global markets.
 
-I build decentralized systems, scale growth engines, and translate complex innovation into practical, human-centered solutions.
-My work lives at the intersection of technology, storytelling, and systems thinking — helping SaaS, AI, and Web3 companies move from idea → adoption → scale.
+## Flagship build: GEO, the Strata Engine
 
----
+[GEO](https://github.com/veektrie/GEO) is the largest system I have built at Strata: a multi-tenant AI content production and deployment engine with a Python core and a Next.js dashboard. Research pipeline, knowledge graph in PostgreSQL with pgvector, brief generation from graph centrality, an editorial gate, CMS adapters for WordPress, Webflow, Sanity and TinaCMS, Google Search Console self-healing loops, and a credit billing ledger. 31 API routes, 83 test functions, documented module by module.
 
-## About Me
+It is a content authority engine, not an outbound system, and I do not claim otherwise. It is pinned first because it proves the engineering depth behind the commercial work: when a pipeline problem needs a system, I build the system. The outbound proof sits beside it in the smaller repos below.
 
-* **Blockchain & DApp Engineering**
-  I design and deploy secure, scalable smart contracts and DApps across Ethereum, Stellar, and other EVM-compatible chains — integrating cross-chain interoperability and real-world use cases like tokenized assets, remittance, and DeFi vault systems.
+## The campaign operating system
 
-* **Growth Systems & Strategy**
-  I’ve led growth initiatives for AI, FinTech, and DeFi startups, moving beyond campaigns to build systematic acquisition, retention, and monetization loops.
-  My focus: funnels, onboarding, lifecycle messaging, analytics, and community-led expansion.
+How a campaign runs when I own it:
 
-* **Ecosystem Building & Mentorship**
-  As a facilitator at SAIL Innovation Lab, I’ve mentored over 200 blockchain developers and students, empowering the next generation of Web3 talent.
-  I’ve also spoken at Stellar West Africa, Web3 Lagos, and Mantle Dev Meetup, sharing insights on growth, decentralization, and digital transformation.
+1. **Start at the commercial claim.** What pipeline outcome, from which accounts, at what acceptable cost per qualified account. If that sentence is not clear, no list gets built.
+2. **Data before copy.** A verified list with a real signal beats clever writing aimed at the wrong accounts. Unverified pattern guesses do not get written; if the waterfall cannot prove a field, the field stays empty.
+3. **Infrastructure before volume.** Domains authenticated, inboxes warmed, bounce and complaint thresholds set, reply handling staffed. Volume on weak infrastructure is how domains die.
+4. **Fail closed.** Missing fields, unverified emails and unmatched domains stop the record instead of guessing. A held lead is cheaper than a wrong-person send.
+5. **One system of record.** HubSpot holds the truth, Smartlead and Instantly hold the activity, attribution connects the two, GA4 and Microsoft Clarity cover the web side.
+6. **Write the result down.** Every experiment, routing rule and waterfall decision gets documented so the next operator can run it without archaeology.
 
-* **Technical Writing & Knowledge Sharing**
-  I author developer documentation and educational articles using Docusaurus, focusing on clarity, accessibility, and real-world context.
-  I believe that impact grows when insights are shared — that’s why I combine teaching with technical execution.
+## Proof artefacts
 
----
+Small labelled builds that show the logic in isolation, all on dummy data, none of it client work:
 
-## My Approach
+- **[GEO, the Strata Engine](https://github.com/veektrie/GEO)**: the flagship build above.
+- **Signal to sequencer gate**: eight checks between a buying signal and a sequencer enrolment, fail closed.
+- **HubSpot RevOps field map**: lifecycle, scoring and routing fields as a tested spec.
+- **Outbound draft validator**: blocks agent-written drafts that invent signals, numbers, verified emails or prices, by checking every claim against the source row.
+- **Clay enrichment waterfall helper**: provider order, verified-only writes, held pattern guesses and a cost log.
+- **Inbound routing table**: segment and region territory routing with SLA clocks, existing-owner precedence, and fail-closed handling for personal domains and duplicates.
 
-**Scaling isn’t a campaign — it’s a system.**
+Each repo says dummy on the label where the data is dummy, because honest proof beats inflated proof.
 
-Every product, protocol, or platform I work with follows this principle:
+## Stack
 
-* **Strategy:** Define audience, message, and distribution loops.
-* **Systems:** Implement repeatable, data-backed growth mechanisms.
-* **Sustainability:** Align growth with trust, compliance, and community.
+| Layer | Tools |
+| --- | --- |
+| Data and enrichment | Clay, Apollo, LinkedIn Sales Navigator |
+| Sending and infrastructure | Smartlead, Instantly, SPF, DKIM, DMARC |
+| CRM and RevOps | HubSpot |
+| Automation | n8n, Zapier, REST APIs |
+| Code | Python, JavaScript |
+| Analytics | GA4, Microsoft Clarity |
 
----
+Clay for two years, HubSpot for four. Python and JavaScript are not decoration: validation, routing, enrichment QA, reply classification and reporting are code in my systems, not manual checks.
 
-## Technical Stack
+## Selected writing
 
-| **Category**        | **Technologies & Tools**                                     |
-| ------------------- | ------------------------------------------------------------ |
-| **Languages**       | JavaScript, TypeScript, Solidity                             |
-| **Frameworks**      | React, Node.js, Docusaurus                                   |
-| **Blockchain**      | Ethereum, Stellar, Smart Contracts, CCIP, Web3.js, Ethers.js |
-| **Tools**           | Git, Docker, Hardhat, CI/CD                                  |
-| **Growth Stack**    | Mixpanel, Amplitude, Google Analytics, CRM Systems           |
-| **Other Expertise** | SEO, Growth Hacking, Technical Writing, Community Building   |
+LinkedIn articles on how I run outbound:
 
----
+- [The Stack Behind the System](https://www.linkedin.com/pulse/stack-behind-system-clay-apollo-n8n-ai-native-setup-victory-adugbo-mdhie)
+- [How I'd Run a Live Cold Email Campaign](https://www.linkedin.com/pulse/how-id-run-live-cold-email-campaign-guide-breaking-gtm-victory-adugbo-aumse)
+- [Signals In, Pipeline Out](https://www.linkedin.com/pulse/signals-pipeline-out-my-approach-building-target-account-adugbo-jiuae)
 
-## Projects & Ecosystem Contributions
+Also sole-authored pieces in Vanguard and TechCabal on fintech, payments and growth.
 
-* **Cross-Chain DApp**
-  Built an interoperability demo using Chainlink CCIP, enabling token and message transfer between Ethereum Sepolia and Base Sepolia testnets.
+## Speaking
 
-* **AI x Blockchain Growth Framework**
-  Designed a lifecycle growth system for an AI platform, integrating funnel analytics, onboarding flows, and referral mechanics.
+Stellar West Africa, Mantle Meetup, and a Web3 Lagos keynote, on growth, payments and building in public markets. That Web3 chapter is background now; the current practice is B2B SaaS and fintech GTM engineering.
 
-* **Developer Mentorship @ SAIL Innovation Lab**
-  Mentored over 200 students and professionals transitioning into blockchain development through structured learning and real-world simulation projects.
+## Background
 
-* **Documentation & Knowledge Base**
-  Rebuilt developer documentation portals with Docusaurus, improving developer retention and onboarding clarity by 60%.
+GTM Engineer at Strata since January 2026. Before that: Orokii (February 2023 to September 2024), Cohorte (May 2024 to March 2025), OneDosh (June to August 2025), consulting for Gado Wallet (September to December 2025), and advisory work with AudaCity from September 2025. The through line is commercial growth systems: outbound, payments and B2B revenue, built as systems with owners, metrics and failure handling.
 
----
+Earlier repos on this profile are learning projects from 2022 onward, mostly JavaScript. They stay up because the path matters, but the pinned work above is the current practice.
 
-## Selected Articles
+## Contact
 
-A selection of my published work exploring the intersection of blockchain, growth, and digital transformation:
-
-Stablecoins without Dollarisation: Adopting the US GENIUS Act for Africa
- — TechCabal • Sep 5, 2025
-A practical blueprint for Africa to supervise stablecoins without ceding monetary sovereignty.
-
-Digital Dollars Gaining Ground as Stablecoins Reshape Global Finance, Challenge Central Banks
- — Vanguard (Viewpoint) • Jul 28, 2025
-Stablecoins are now a mainstream money rail; regulators must adapt to transparency, redemption, and reserve risks.
-
-Stablecoins Are Changing Money Faster Than Central Banks Can Keep Up
- — LinkedIn Article • Aug 11, 2025
-Why 'digital dollars' are outpacing legacy rails—and what that means for emerging markets.
-
-Layer-2 Rails & Account Abstraction: Sub-Cent Payments Are No Longer Theory
- — LinkedIn Article • 2025
-Design principles for ultra-cheap payments on L2s and AA wallets—aimed at real commerce, not demos.
-
-Explore vs. Execute — The Crossroads of Startup Evolution
- — LinkedIn Article • 2025
-A framework for African fintech and Web3 teams to balance shipping speed with reliability as they scale.
-
-From Early Adopters to Ideal Customers — The Crucial Step for Startups
- — LinkedIn Article • 2025
-A practical playbook for turning early-adopter traction into a clear ICP and repeatable GTM motion.
-
-(Explore more on my [Portfolio](https://adugbovictory.lovable.app/))
-
----
-
-## Speaking & Mentorship Highlights
-
-* Facilitator — Blockchain Program, SAIL Innovation Lab
-* Speaker — Stellar West Africa Conference
-* Panelist — Web3 Lagos Conference
-* Contributor — Mantle Dev Meetup
-
----
-
-## Let's Connect
-
-Let’s collaborate on the next generation of decentralized and data-driven systems.
-
-* **Portfolio:** [adugbo-victory.vercel.app](https://adugbovictory.lovable.app/)
-* **LinkedIn:** [linkedin.com/in/adugbovictory](https://www.linkedin.com/in/adugbovictory)
-* **Email:** [adugbovictory@gmail.com](mailto:adugbovictory@gmail.com)
-* **GitHub:** [github.com/veektrie](https://github.com/veektrie)
-
----
-
-**“Technology shapes the future, but systems sustain it. I build both.”**
-
----
+Strata: aeostrata.com
