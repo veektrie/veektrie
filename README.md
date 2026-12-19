@@ -25,14 +25,14 @@ How a campaign runs when I own it:
 
 ## Proof artefacts
 
-Small labelled builds that show the logic in isolation, all on dummy data, none of it client work:
+Small labelled builds that show the logic in isolation, all on dummy data, none of it client work. Tested Python, 52 tests across the five smaller repos:
 
 - **[GEO, the Strata Engine](https://github.com/veektrie/GEO)**: the flagship build above.
-- **Signal to sequencer gate**: eight checks between a buying signal and a sequencer enrolment, fail closed.
-- **HubSpot RevOps field map**: lifecycle, scoring and routing fields as a tested spec.
-- **Outbound draft validator**: blocks agent-written drafts that invent signals, numbers, verified emails or prices, by checking every claim against the source row.
-- **Clay enrichment waterfall helper**: provider order, verified-only writes, held pattern guesses and a cost log.
-- **Inbound routing table**: segment and region territory routing with SLA clocks, existing-owner precedence, and fail-closed handling for personal domains and duplicates.
+- **[signal-to-sequencer-gate](https://github.com/veektrie/signal-to-sequencer-gate)**: eight checks between a buying signal and a sequencer enrolment, fail closed. 14 tests, dummy data.
+- **[outbound-draft-validator](https://github.com/veektrie/outbound-draft-validator)**: blocks agent-written drafts that invent signals, numbers, verified emails or prices, by checking every claim against the source row. 8 tests, dummy data.
+- **[clay-enrichment-waterfall-helper](https://github.com/veektrie/clay-enrichment-waterfall-helper)**: provider order, verified-only writes, held pattern guesses and a cost log. 7 tests, dummy data.
+- **[hubspot-revops-field-map](https://github.com/veektrie/hubspot-revops-field-map)**: lifecycle, scoring and routing fields as a tested spec. 14 tests, dummy data.
+- **[inbound-routing-table](https://github.com/veektrie/inbound-routing-table)**: segment and region territory routing with SLA clocks, existing-owner precedence, and fail-closed handling for personal domains and duplicates. 9 tests, dummy data.
 
 Each repo says dummy on the label where the data is dummy, because honest proof beats inflated proof.
 
@@ -56,6 +56,14 @@ LinkedIn articles on how I run outbound:
 - [The Stack Behind the System](https://www.linkedin.com/pulse/stack-behind-system-clay-apollo-n8n-ai-native-setup-victory-adugbo-mdhie)
 - [How I'd Run a Live Cold Email Campaign](https://www.linkedin.com/pulse/how-id-run-live-cold-email-campaign-guide-breaking-gtm-victory-adugbo-aumse)
 - [Signals In, Pipeline Out](https://www.linkedin.com/pulse/signals-pipeline-out-my-approach-building-target-account-adugbo-jiuae)
+
+Systems around outbound, written as tested templates on labelled dummy proof:
+
+- [Inbound lead routing: owner, clock and fallback](https://www.linkedin.com/pulse/owner-clock-fallback-how-id-test-inbound-lead-routing-victory-adugbo-uazfc/)
+- [HubSpot and Salesforce field mapping: same record, two CRMs](https://www.linkedin.com/pulse/same-record-two-crms-hubspot-salesforce-field-mapping-victory-adugbo-4369c/)
+- [GTM data pipelines: refresh, log, fail loudly](https://www.linkedin.com/pulse/refresh-log-fail-loudly-how-id-test-gtm-data-pipeline-victory-adugbo-4opuc/)
+- [PLG signals: defining product qualified leads](https://www.linkedin.com/pulse/sign-up-signal-how-id-define-product-qualified-leads-plg-adugbo-tyknc/)
+- [Closed-won handoff from sales to customer success](https://www.linkedin.com/pulse/closed-won-handoff-sales-customer-success-template-id-victory-adugbo-wupsc/)
 
 Also sole-authored pieces in Vanguard and TechCabal on fintech, payments and growth.
 
