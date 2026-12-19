@@ -65,7 +65,17 @@ Systems around outbound, written as tested templates on labelled dummy proof:
 - [PLG signals: defining product qualified leads](https://www.linkedin.com/pulse/sign-up-signal-how-id-define-product-qualified-leads-plg-adugbo-tyknc/)
 - [Closed-won handoff from sales to customer success](https://www.linkedin.com/pulse/closed-won-handoff-sales-customer-success-template-id-victory-adugbo-wupsc/)
 
-Also sole-authored pieces in Vanguard and TechCabal on fintech, payments and growth.
+Sole-authored pieces on stablecoins and payments infrastructure:
+
+- [TechCabal, September 2025: Stablecoins without dollarisation: Adopting the US GENIUS Act for Africa](https://techcabal.com/2025/09/05/stablecoins-in-africa-us-genius-act/)
+- [Vanguard, July 2025: Digital dollars gaining ground as stablecoins reshape global finance](https://www.vanguardngr.com/2025/07/digital-dollars-gaining-ground-as-stablecoins-reshape-global-finance-challenge-central-banks/)
+
+Featured in coverage of speaking and mentoring work:
+
+- [THISDAY, August 2025: Mantle Developer Meetup](https://www.thisdaylive.com/2025/08/02/mantle-developer-meetup-spurs-momentum-for-nigerias-web3-ecosystem/)
+- [Vanguard, July 2025: Stellar West Africa Conference](https://www.vanguardngr.com/2025/07/nigeria-sets-pace-for-african-web3-adoption-as-stellar-west-africa-conference-rings-bell/)
+- [Independent Nigeria, August 2025: Web3 Lagos Conference](https://independent.ng/one-dollar-many-chains-lagos-pushes-africas-cross-border-money-beyond-bridges/)
+- [THISDAY, October 2025: SAIL Innovation Lab blockchain programme](https://www.thisdaylive.com/2025/10/17/sail-innovation-labs-blockchain-program-empowers-youth-bridges-global-tech-hiring-gap/)
 
 ## Speaking
 
