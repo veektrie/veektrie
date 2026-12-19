@@ -25,14 +25,14 @@ How a campaign runs when I own it:
 
 ## Proof artefacts
 
-Small labelled builds that show the logic in isolation, all on dummy data, none of it client work. Tested Python, 52 tests across the five smaller repos:
+Small labelled builds that show the logic in isolation, all on dummy data, none of it client work. Tested Python, 201 tests across the five smaller repos:
 
 - **[GEO, the Strata Engine](https://github.com/veektrie/GEO)**: the flagship build above.
-- **[signal-to-sequencer-gate](https://github.com/veektrie/signal-to-sequencer-gate)**: eight checks between a buying signal and a sequencer enrolment, fail closed. 14 tests, dummy data.
-- **[outbound-draft-validator](https://github.com/veektrie/outbound-draft-validator)**: blocks agent-written drafts that invent signals, numbers, verified emails or prices, by checking every claim against the source row. 8 tests, dummy data.
-- **[clay-enrichment-waterfall-helper](https://github.com/veektrie/clay-enrichment-waterfall-helper)**: provider order, verified-only writes, held pattern guesses and a cost log. 7 tests, dummy data.
-- **[hubspot-revops-field-map](https://github.com/veektrie/hubspot-revops-field-map)**: lifecycle, scoring and routing fields as a tested spec. 14 tests, dummy data.
-- **[inbound-routing-table](https://github.com/veektrie/inbound-routing-table)**: segment and region territory routing with SLA clocks, existing-owner precedence, and fail-closed handling for personal domains and duplicates. 9 tests, dummy data.
+- **[signal-to-sequencer-gate](https://github.com/veektrie/signal-to-sequencer-gate)**: eight checks between a buying signal and a sequencer enrolment, fail closed. 30 tests, dummy data.
+- **[outbound-draft-validator](https://github.com/veektrie/outbound-draft-validator)**: blocks agent-written drafts that invent signals, numbers, verified emails or prices, by checking every claim against the source row. 50 tests, dummy data.
+- **[clay-enrichment-waterfall-helper](https://github.com/veektrie/clay-enrichment-waterfall-helper)**: provider order, verified-only writes, held pattern guesses and a cost log. 20 tests, dummy data.
+- **[hubspot-revops-field-map](https://github.com/veektrie/hubspot-revops-field-map)**: lifecycle, scoring and routing fields as a tested spec. 49 tests, dummy data.
+- **[inbound-routing-table](https://github.com/veektrie/inbound-routing-table)**: segment and region territory routing with SLA clocks, existing-owner precedence, and fail-closed handling for personal domains and duplicates. 52 tests, dummy data.
 
 Each repo says dummy on the label where the data is dummy, because honest proof beats inflated proof.
 
